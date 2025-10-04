@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📦 Controle de Compras</h1>
+            <p>Gerencie suas compras e previsões</p>
+            <br>
+            <a href="fornecedores.html" class="btn">📋 Gerenciar Fornecedores</a>
+        </div>
+
+        <div class="card">
+            <h2>Nova Compra</h2>
+            <form id="compraForm">
+                <div class="form-group">
+                    <label for="fornecedor">Fornecedor</label>
+                    <input list="fornecedoresList" id="fornecedor" placeholder="Selecione ou digite" required>
+                    <datalist id="fornecedoresList"></datalist>
+                </div>
+
+                <div class="form-group">
+                    <label for="dataCompra">Data da Compra</label>
+                    <input type="date" id="dataCompra" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dataPrevisao">Previsão Próxima Compra</label>
+                    <input type="date" id="dataPrevisao" required>
+                </div>
+
+                <button type="submit" class="btn">Adicionar Compra</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Compras Registradas</h2>
+            <div id="comprasList" class="compras-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Fornecedores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏢 Cadastro de Fornecedores</h1>
+            <p>Gerencie seus fornecedores</p>
+            <br>
+            <a href="index.html" class="btn">⬅ Voltar</a>
+        </div>
+
+        <div class="card">
+            <h2>Novo Fornecedor</h2>
+            <form id="fornecedorForm">
+                <div class="form-group">
+                    <label for="nomeFornecedor">Nome do Fornecedor</label>
+                    <input type="text" id="nomeFornecedor" placeholder="Ex: Casa do Campo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contatoFornecedor">Contato (opcional)</label>
+                    <input type="text" id="contatoFornecedor" placeholder="Telefone, WhatsApp, etc.">
+                </div>
+
+                <button type="submit" class="btn">Adicionar Fornecedor</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Fornecedores Cadastrados</h2>
+            <div id="fornecedoresListDisplay" class="compras-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
