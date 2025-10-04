@@ -22,9 +22,15 @@
             <form id="compraForm">
                 <div class="form-group">
                     <label for="fornecedor">Fornecedor</label>
-                    <input list="fornecedoresList" id="fornecedor" placeholder="Selecione ou digite" required>
-                    <datalist id="fornecedoresList"></datalist>
+                    <div class="select-container">
+                        <select id="fornecedor" required>
+                            <option value="">Selecione um fornecedor</option>
+                        </select>
+                        <button type="button" class="btn-add-fornecedor"
+                            onclick="window.location='fornecedores.html'">➕</button>
+                    </div>
                 </div>
+
 
                 <div class="form-group">
                     <label for="dataCompra">Data da Compra</label>

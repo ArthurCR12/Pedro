@@ -89,3 +89,41 @@ input {
     text-align: center;
     color: #777;
 }
+
+.select-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.select-container select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #f9fafb;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.select-container select:focus {
+    border-color: #2563eb;
+    background-color: #fff;
+    outline: none;
+}
+
+.btn-add-fornecedor {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.btn-add-fornecedor:hover {
+    background: #1e40af;
+}
+

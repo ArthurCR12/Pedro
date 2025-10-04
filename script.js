@@ -72,12 +72,12 @@ function carregarFornecedores() {
     fornecedores = JSON.parse(localStorage.getItem("fornecedores") || "[]");
 
     // Preenche datalist (em index.html)
-    const datalist = document.getElementById("fornecedoresList");
-    if (datalist) {
-        datalist.innerHTML = fornecedores
-            .map(f => `<option value="${f.nome}">`)
-            .join("");
+    const select = document.getElementById("fornecedor");
+    if (select) {
+        select.innerHTML = `<option value="">Selecione um fornecedor</option>` +
+            fornecedores.map(f => `<option value="${f.nome}">${f.nome}</option>`).join("");
     }
+
 
     // Exibe lista (em fornecedores.html)
     const lista = document.getElementById("fornecedoresListDisplay");
